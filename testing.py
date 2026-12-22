@@ -1,5 +1,4 @@
 # Central linter retry
-# Testing centralized Python auto-linter
 import os
 import sys
 import json
