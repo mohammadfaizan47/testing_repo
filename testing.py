@@ -1,4 +1,3 @@
-# Central linter retry
 import os
 import sys
 import json
