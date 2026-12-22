@@ -1,6 +1,3 @@
-# Testing file and below is the code
-
-
 def greet(name):
     message = "Hello " + name
     print(message)
